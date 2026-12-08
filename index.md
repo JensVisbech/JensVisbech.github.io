@@ -33,6 +33,7 @@ Links: [ResearchGate](https://www.researchgate.net/profile/Jens_Visbech), [DTU O
 
 ### Relevant preprints
 All preprints are submitted for journal publication and are currently under review.
+* **Visbech, J**, Engsig-Karup, AP, Bingham, HB, Ricchiuto, M. A polynomial-corrected shifted boundary method for fully nonlinear wave-structure interaction simulations on non-conformal spectral elements. Preprint on arXiv (2612.08743). 2026. Available on [arXiv](https://arxiv.org/abs/2612.08743).
 * **Visbech, J**, Engsig-Karup, AP, Bingham, HB, Ricchiuto, M. A high-order polynomial-corrected shifted boundary method for simulating fully nonlinear water waves. Preprint on arXiv (2608.28123). 2026. Available on [arXiv](https://arxiv.org/abs/2608.28123).
 * Ciallella, C, **Visbech, J**. Generalized high-order minimization-based polynomial corrections on unfitted spectral elements for the Poisson problem. Preprint on arXiv (2608.06999). 2026. Available on [arXiv](https://arxiv.org/abs/2608.06999).
 * Minniti, S, **Visbech, J**, Eskilsson, C, Parolini, N, Engsig-Karup, AP. A High-Order Spectral Element Solver for Steady-State Free Surface Flows. Preprint on arXiv (2512.23648). 2025. Available on [arXiv](https://arxiv.org/abs/2512.23648).
@@ -46,6 +47,8 @@ All conference papers have undergone some peer-review process.
 * **Visbech, J**, Bingham, HB, Eskilsson, C, Palm, J, Engsig-Karup, AP. A high-order spectral element based time-domain simulation of a model-scale floating offshore wind turbine. Proceedings of ISOPE-2023. 2023. Available on [ResearchGate](https://www.researchgate.net/publication/369269201_A_High-order_Spectral_Element_based_Time-Domain_Simulation_of_a_Model-Scale_Floating_Offshore_Wind_Turbine).
 * **Visbech, J**, Engsig-Karup, AP, Bingham, HB. Efficient computation of the linear radiation problem using a spectral element method. Proceedings of IWWWFB37. 2022. Available on [ResearchGate](https://www.researchgate.net/publication/360261450_Efficient_Computation_of_the_Linear_Radiation_Problem_using_a_Spectral_Element_Method).
 
+### Theses
+* **Visbech, J**. Efficient Added Mass calculations for floating bodies using the Spectral Element Method. M.Sc. Thesis. 2022. 
 
 ### Other published work
 * Schou, A, **Visbech, J**, Engsig-Karup, AP. Estimating Hydrodynamic Coefficients for Floating Offshore Structures from Movement Data Using Physics-Informed Neural Networks. Preprint on arXiv (2607.04967). 2026. Available on [arXiv](https://arxiv.org/abs/2607.04967).
